@@ -1,12 +1,138 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8217B560-4082-4EE7-A75E-399DA4E5159E}|Restaurant.Tests\\Restaurant.Tests.csproj|c:\\leo\\git\\leandrodbechara\\restaurant\\restaurant.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8217B560-4082-4EE7-A75E-399DA4E5159E}|Restaurant.Tests\\Restaurant.Tests.csproj|solutionrelative:restaurant.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B756B4E-3971-47BE-8828-6DCC474F0E06}|Restaurant.Shared\\Restaurant.Shared.csproj|c:\\leo\\git\\leandrodbechara\\restaurant\\restaurant.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B756B4E-3971-47BE-8828-6DCC474F0E06}|Restaurant.Shared\\Restaurant.Shared.csproj|solutionrelative:restaurant.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EB48275-8208-4FCF-BE1C-318DF7192877}|Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj|c:\\leo\\git\\leandrodbechara\\restaurant\\restaurant.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EB48275-8208-4FCF-BE1C-318DF7192877}|Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj|solutionrelative:restaurant.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C3A6ED-CB4E-442C-9C29-DDB892C8C494}|Restaurant.Application\\Restaurant.Application.csproj|c:\\leo\\git\\leandrodbechara\\restaurant\\restaurant.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C3A6ED-CB4E-442C-9C29-DDB892C8C494}|Restaurant.Application\\Restaurant.Application.csproj|solutionrelative:restaurant.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E44BFD2D-6EFE-49AA-951B-78E3090F68F1}|Restaurant.Domain\\Restaurant.Domain.csproj|c:\\leo\\git\\leandrodbechara\\restaurant\\restaurant.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E44BFD2D-6EFE-49AA-951B-78E3090F68F1}|Restaurant.Domain\\Restaurant.Domain.csproj|solutionrelative:restaurant.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C10733-208C-4725-92C8-4C13BC136952}|Restaurant.Desktop\\Restaurant.Desktop.csproj|c:\\leo\\git\\leandrodbechara\\restaurant\\restaurant.desktop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61C10733-208C-4725-92C8-4C13BC136952}|Restaurant.Desktop\\Restaurant.Desktop.csproj|solutionrelative:restaurant.desktop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C10733-208C-4725-92C8-4C13BC136952}|Restaurant.Desktop\\Restaurant.Desktop.csproj|c:\\leo\\git\\leandrodbechara\\restaurant\\restaurant.desktop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C10733-208C-4725-92C8-4C13BC136952}|Restaurant.Desktop\\Restaurant.Desktop.csproj|solutionrelative:restaurant.desktop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Restaurant.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Restaurant.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:46:14.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "Restaurant.Shared\\Class1.cs",
+              "ToolTip": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Shared\\Class1.cs",
+              "RelativeToolTip": "Restaurant.Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:43:14.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Restaurant.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Restaurant.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:41:30.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Restaurant.Application\\Class1.cs",
+              "ToolTip": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Application\\Class1.cs",
+              "RelativeToolTip": "Restaurant.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:41:08.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Restaurant.Domain\\Class1.cs",
+              "ToolTip": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Domain\\Class1.cs",
+              "RelativeToolTip": "Restaurant.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:40:12.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Desktop\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Restaurant.Desktop\\MainWindow.xaml",
+              "ToolTip": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Desktop\\MainWindow.xaml",
+              "RelativeToolTip": "Restaurant.Desktop\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-30T23:39:27.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Desktop\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Restaurant.Desktop\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Leo\\Git\\LeandroDBechara\\Restaurant\\Restaurant.Desktop\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Restaurant.Desktop\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:39:26.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
